@@ -15,7 +15,6 @@
   <a href="mailto:l1f23bsds0075@ucp.edu.pk">
     <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>
-  <img src="https://img.shields.io/badge/Phone-(+92)--349--4276443-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"/>
 </p>
 
 <p align="center">
@@ -34,6 +33,8 @@ I'm a **Data Science undergraduate** who builds end-to-end AI systems — from r
 - 🍽️ Created **DealRadar** a restaurant deal aggregator with AI chatbot (scored 97/100)
 - 🏥 Built **MediExplain AI** a multi-agent medical report explainer using LLaMA-3.3-70B
 - 📊 Benchmarked **10 NLP architectures** from RNN to RoBERTa on Flipkart reviews
+- 🛡️ Built an **Explainable IDS** on CICIoT2023 — XGBoost + SHAP, tested on unseen attack categories
+- 🧬 Final Year Project: **PulmoTrace** — AI-based lung cancer subtype classification from liquid biopsy mutation data
 
 ---
 
@@ -56,6 +57,8 @@ I'm a **Data Science undergraduate** who builds end-to-end AI systems — from r
 ![BERT](https://img.shields.io/badge/BERT%20%7C%20RoBERTa%20%7C%20T5-764ABC?style=flat-square)
 ![Groq](https://img.shields.io/badge/Groq%20API-F55036?style=flat-square)
 ![LLaMA](https://img.shields.io/badge/LLaMA%203.3%2070B-0467DF?style=flat-square)
+![XGBoost](https://img.shields.io/badge/XGBoost-189FDD?style=flat-square)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
 
 ### Automation & Tools
 ![n8n](https://img.shields.io/badge/n8n-EF4B4B?style=flat-square&logo=n8n&logoColor=white)
@@ -115,13 +118,22 @@ I'm a **Data Science undergraduate** who builds end-to-end AI systems — from r
 
 ---
 
-### 🧠 Deep NLP Sentiment Analysis Benchmark
-> Comprehensive benchmark of 10 NLP architectures on Flipkart reviews
+### 🛡️ [Explainable AI for Intrusion Detection on Unseen Attacks](https://github.com/adil-7t1/Explainable-AI-for-Intrusion-Detection-on-Unseen-Attacks)
+> Explainable IDS on CICIoT2023, tested on attack categories the model never saw in training
 
-- **Stack:** Python · TensorFlow · BERT · DistilBERT · RoBERTa · T5
-- Benchmarked **10 models**: RNN → LSTM → GRU → BiLSTM → TextCNN → BERT → RoBERTa
-- Full comparative report with Accuracy, Precision, Recall, F1, training time
-- **RoBERTa** achieved best performance
+- **Stack:** Python · XGBoost · scikit-learn · SHAP
+- **Leakage-aware protocol:** deduplication across splits, preprocessing fitted on train only, alert threshold fixed at 1% false-positive rate
+- **Leave-one-category-out** unseen-attack evaluation: XGBoost vs benign-only Isolation Forest
+- **SHAP** global + per-alert explanations, with computational cost measured
+
+---
+
+### 🧬 PulmoTrace — Final Year Project *(private repo)*
+> AI-based lung cancer subtype classification from liquid biopsy mutation data
+
+- **Stack:** Python · Machine Learning · Genomic mutation data
+- Classifies lung cancer subtypes from liquid biopsy (blood-based) mutation profiles
+- Non-invasive approach: subtype prediction without tissue biopsy
 
 ---
 
@@ -139,7 +151,6 @@ I'm a **Data Science undergraduate** who builds end-to-end AI systems — from r
 | | |
 |---|---|
 | 📧 **Email** | l1f23bsds0075@ucp.edu.pk |
-| 📞 **Phone** | (+92)-349-4276443 |
 | 💼 **LinkedIn** | [muhammad-adil-khan-b5aa48201](https://www.linkedin.com/in/muhammad-adil-khan-b5aa48201) |
 | 🐳 **DockerHub** | [hub.docker.com/repositories/adil7t1](https://hub.docker.com/repositories/adil7t1) |
 | 🏫 **University** | University of Central Punjab, Lahore |
