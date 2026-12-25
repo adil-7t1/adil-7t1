@@ -25,16 +25,16 @@
 
 ## 🚀 About Me
 
-I'm a **Data Science undergraduate** who builds end-to-end AI systems — from real-time big data pipelines to intelligent WhatsApp assistants. I love turning complex problems into clean, working solutions.
+I'm a **Data Science undergraduate** who builds end-to-end AI systems, from real-time big data pipelines to intelligent WhatsApp assistants. I love turning complex problems into clean, working solutions.
 
-- 🎓 **BS Data Science** University of Central Punjab (Oct 2023 – Present)
+- 🎓 **BS Data Science** University of Central Punjab (Oct 2023 - Present)
 - 🤖 Built **Aria** a full WhatsApp AI Assistant with voice, image & web search
 - 🔴 Engineered a **Fraud Detection** pipeline on 6.3M+ transactions using PySpark + Kafka
 - 🍽️ Created **DealRadar** a restaurant deal aggregator with AI chatbot (scored 97/100)
 - 🏥 Built **MediExplain AI** a multi-agent medical report explainer using LLaMA-3.3-70B
 - 📊 Benchmarked **10 NLP architectures** from RNN to RoBERTa on Flipkart reviews
-- 🛡️ Built an **Explainable IDS** on CICIoT2023 — XGBoost + SHAP, tested on unseen attack categories
-- 🧬 Final Year Project: **PulmoTrace** — AI-based lung cancer subtype classification from liquid biopsy mutation data
+- 🛡️ Built an **Explainable IDS** on CICIoT2023: XGBoost + SHAP, tested on unseen attack categories
+- 🧬 Final Year Project: **PulmoTrace**: AI-based lung cancer subtype classification from liquid biopsy mutation data
 
 ---
 
@@ -128,7 +128,7 @@ I'm a **Data Science undergraduate** who builds end-to-end AI systems — from r
 
 ---
 
-### 🧬 PulmoTrace — Final Year Project *(private repo)*
+### 🧬 PulmoTrace: Final Year Project *(private repo)*
 > AI-based lung cancer subtype classification from liquid biopsy mutation data
 
 - **Stack:** Python · Machine Learning · Genomic mutation data
